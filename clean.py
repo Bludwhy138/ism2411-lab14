@@ -1,3 +1,19 @@
+"""
+SELF-ASSESSMENT
+
+1. Filling missing values feels the most ambiguous because it can change the data.
+   Before making that decision, I would want to know why the values are missing
+   and how important they are to the analysis.
+
+2. My comments explain both what I did and why I did it. For example, I removed
+   rows missing order_id or order_date because they are essential identifiers,
+   and I removed quantity_sold values of 9999 because they are placeholder errors.
+
+3. The most surprising thing was finding quantity_sold values of 9999 and
+   negative revenues. The 9999 values were data entry errors, while the negative
+   revenues represented customer returns.
+"""
+
 # ---Exercise 1---
 
 import pandas as pd
