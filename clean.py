@@ -54,3 +54,15 @@ print("Duplicates:", df.duplicated().sum())
 df = df.drop_duplicates()
 
 print("Shape after removing duplicates:", df.shape)
+
+# ---Exercise 6---
+
+print(df.describe())
+# Suspicious statistics:
+# 1. Some revenue values are negative. These likely represent customer returns.
+# 2. A quantity_sold value of 9999 is unrealistically high and appears to be a placeholder/error.
+
+# Remove rows where quantity_sold is 9999 because it is clearly invalid data.
+df = df[df['quantity_sold'] != 9999]
+
+print("Shape after removing 9999 quantity rows:", df.shape)
