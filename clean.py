@@ -11,3 +11,9 @@ df = pd.read_csv('data/messy_sales.csv')
 
 df.info()
 print(df.isnull().sum())
+
+# ---Exercise 2---
+
+df.columns = df.columns.str.lower().str.replace(' ', '_')
+
+print(df.columns.tolist())
