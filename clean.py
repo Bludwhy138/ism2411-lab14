@@ -66,3 +66,18 @@ print(df.describe())
 df = df[df['quantity_sold'] != 9999]
 
 print("Shape after removing 9999 quantity rows:", df.shape)
+
+# ---Exercise 7---
+
+df.to_csv('data/clean_sales.csv', index=False)
+
+df_check = pd.read_csv('data/clean_sales.csv')
+
+print(df_check.info())
+
+df_check = pd.read_csv(
+    'data/clean_sales.csv',
+    parse_dates=['order_date']
+)
+
+print(df_check.info())
